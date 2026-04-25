@@ -1,0 +1,19 @@
+# Local genomic data. These files are usually too large for GitHub.
+*.fna.gz
+*.fa.gz
+*.fasta.gz
+*.fna
+*.fa
+*.fasta
+!testdata/*.fna
+!testdata/*.fa
+!testdata/*.fasta
+
+# Go build and test output.
+*.test
+coverage.out
+
+# Local editor and OS files.
+.DS_Store
+.idea/
+.vscode/
